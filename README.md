@@ -81,6 +81,9 @@ Provides:
 * Estimated delivery date based on order status
 
 ---
+## 🌍 Live Demo
+https://laundry-order-management.onrender.com
+---
 
 # 🔗 API Endpoints
 
@@ -91,6 +94,8 @@ Provides:
 | PUT    | /orders/{id}/status | Update order status                    |
 | GET    | /orders/dashboard   | Get dashboard summary                  |
 
+---
+Note: Uses H2 in-memory database, data resets on restart.
 ---
 
 # 🧠 AI Usage Report
